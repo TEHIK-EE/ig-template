@@ -1,0 +1,15 @@
+{%- comment -%}
+  Inlines an SVG from _includes (e.g. one the IG Publisher renders from input/images-source/*.plantuml).
+  Leading processing instructions (<?xml ...?>, <?plantuml 1.2026.1?>) are removed: inside a page they are not
+  valid HTML and the IG Publisher would render them as visible text.
+  Usage: {% include inline-svg.html file="sample.svg" %}
+{%- endcomment -%}
+{%- capture svg -%}{% include {{ include.file }} %}{%- endcapture -%}
+{%- for i in (1..3) -%}
+  {%- assign head = svg | strip | slice: 0, 2 -%}
+  {%- if head == '<?' -%}
+    {%- assign pi = svg | split: '?>' | first | append: '?>' -%}
+    {%- assign svg = svg | remove_first: pi | strip -%}
+  {%- endif -%}
+{%- endfor -%}
+{{ svg }}
