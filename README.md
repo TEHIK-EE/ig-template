@@ -5,10 +5,10 @@ TEHIK look (logo, colours, header) for FHIR implementation guides, based on HL7'
 
 ## Use in an IG
 
-In the IG's `ig.ini`:
+In the IG's `ig.ini`, with the [latest release](https://github.com/TEHIK-EE/ig-template/releases/latest) tag:
 
 ```ini
-template = https://github.com/TEHIK-EE/ig-template/tree/v1.0.0
+template = https://github.com/TEHIK-EE/ig-template/tree/v1.0.1
 ```
 
 The IG Publisher downloads the template at that tag. Do not copy the template into the IG.
@@ -50,8 +50,9 @@ Requires docker (or another OCI container tool).
 
 1. If the IGs should get a newer HL7 base, update the version of `fhir2.base.template` in
    [package/package.json](package/package.json). Use a released version, not `current`.
-2. Set `version` in [package/package.json](package/package.json).
-3. Tag the commit `v<version>`, e.g. `v1.1.0`. Never move or delete a tag.
+2. Set `version` in [package/package.json](package/package.json), commit and push.
+3. Create the release, which also creates the tag: `gh release create v<version> --generate-notes`, e.g. `v1.1.0`.
+   Never move or delete a tag.
 4. IGs switch to the new tag in their `ig.ini`. Published IG versions keep the look they were built with.
 
 ## Contents
