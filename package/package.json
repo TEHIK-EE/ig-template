@@ -1,6 +1,6 @@
 {
   "name": "ee.tehik.template",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "fhir.template",
   "license": "MIT",
   "description": "TEHIK look for Estonian FHIR implementation guides",

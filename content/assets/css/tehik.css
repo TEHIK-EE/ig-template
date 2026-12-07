@@ -53,14 +53,6 @@ p, li {
 table.grid td {
     font-size: 13px;
 }
-h1, h2, h3, h4, h5, h6 {
-    margin: 1em 0 0.4em 0;
-    color: #197e8a;
-}
-
-p, li {
-    font-size: 13px;
-}
 
 table {
     border-collapse: collapse;
@@ -74,6 +66,11 @@ thead tr {
     background-color: #099eb0;
     color: #ffffff;
     text-align: left;
+}
+
+/* Filter dropdowns in table headers (e.g. Type on the Artifacts page) are white: dark text */
+thead .dt-filter-trigger, thead .dt-filter-menu {
+    color: #333333;
 }
 
 th, td {
