@@ -1,6 +1,6 @@
 {
   "name": "ee.tehik.template",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "type": "fhir.template",
   "license": "MIT",
   "description": "TEHIK look for Estonian FHIR implementation guides",
@@ -8,6 +8,6 @@
   "canonical": "https://github.com/TEHIK-EE/ig-template",
   "base": "fhir2.base.template",
   "dependencies": {
-    "fhir2.base.template": "1.0.0"
+    "fhir2.base.template": "1.1.1"
   }
 }
