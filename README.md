@@ -8,7 +8,7 @@ TEHIK look (logo, colours, header) for FHIR implementation guides, based on HL7'
 In the IG's `ig.ini`, with the [latest release](https://github.com/TEHIK-EE/ig-template/releases/latest) tag:
 
 ```ini
-template = https://github.com/TEHIK-EE/ig-template/tree/v1.0.1
+template = https://github.com/TEHIK-EE/ig-template/tree/v1.0.2
 ```
 
 The IG Publisher downloads the template at that tag. Do not copy the template into the IG.
